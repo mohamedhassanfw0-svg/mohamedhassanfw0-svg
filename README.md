@@ -25,7 +25,7 @@ I am a Computer Science student with a strong passion for cybersecurity and defe
 ---
 
 ### 📊 GitHub Overview
-![Mohamed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamedhassanfw0-svg&show_icons=true&theme=default&hide_border=true)
+![Mohamed's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamedhassanfw0-svg&theme=default)
 
 ---
 
