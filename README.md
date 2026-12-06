@@ -25,10 +25,9 @@ I am a Computer Science student with a strong passion for cybersecurity and defe
 ---
 
 ### 📊 GitHub Overview
-![mohamedhassanfw0-svg]()
+![Mohamed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamedhassanfw0-svg&show_icons=true&theme=default&hide_border=true)
 
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [Mohamed Hassan](www.linkedin.com/in/mohamed-saadeldin67)
-- **Email:** mohamedhassanfw0@gmail.com
+- **LinkedIn:** [Mohamed Hassan](https://www.linkedin.com/in/mohamed-saadeldin67)
