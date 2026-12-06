@@ -31,3 +31,5 @@ I am a Computer Science student with a strong passion for cybersecurity and defe
 
 ### 📫 Connect with Me
 - **LinkedIn:** [Mohamed Hassan](https://www.linkedin.com/in/mohamed-saadeldin67)
+- **Email:** [mohamedhassanfw0@gmail.com](mailto:mohamedhassanfw0@gmail.com)
+- **Instagram:** [@eng_mohamed007_](https://www.instagram.com/eng_mohamed007_/)
