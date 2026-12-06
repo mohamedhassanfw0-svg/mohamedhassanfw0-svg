@@ -15,7 +15,10 @@ I am a Computer Science student with a strong passion for cybersecurity and defe
 
 ### 🛠️ Skills & Tools
 **Programming Languages:**
+
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash Script](https://img.shields.io/badge/Bash_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 
 **Core Areas:**
 - Data Structures & Algorithms
